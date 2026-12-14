@@ -22,3 +22,4 @@ Thumbs.db
 
 # Gradle wrapper cache
 .gradle/
+*.jks
